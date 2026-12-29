@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fps_unlimited",
+  "version": "${version}",
+  "name": "FPS Unlimited",
+  "description": "Behind-the-scenes performance optimizations while preserving vanilla visuals and gameplay.",
+  "authors": [
+    "CrystalPlayz"
+  ],
+  "contact": {
+    "sources": "https://github.com/imnotcrystalplayz-web/FPS-UNLIMITED"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.crystalplayz.fpsunlimited.FPSUnlimited"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
