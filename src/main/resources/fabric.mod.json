@@ -15,6 +15,9 @@
   "entrypoints": {
     "main": [
       "dev.crystalplayz.fpsunlimited.FPSUnlimited"
+    ],
+    "client": [
+      "dev.crystalplayz.fpsunlimited.client.FPSUnlimitedClient"
     ]
   },
   "depends": {
