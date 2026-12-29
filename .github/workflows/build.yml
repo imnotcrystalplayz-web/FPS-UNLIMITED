@@ -29,3 +29,11 @@ jobs:
 
       - name: Build mod
         run: gradle build --no-daemon
+
+      - name: Upload compiled mod JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: fps-unlimited-minecraft-26.3
+          path: build/libs/*.jar
+          if-no-files-found: error
+          retention-days: 14
