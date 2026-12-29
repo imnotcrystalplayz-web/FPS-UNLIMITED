@@ -32,13 +32,20 @@ FPS Unlimited targets the highest-value areas first:
 
 ## Current implementation
 
-The first performance integration uses Fabric API 0.170.0+26.3. Its 26.3 release line includes an optimization that collects block-entity render data once per chunk, reducing repeated preparation work. FPS Unlimited will build its own targeted optimizations on top of this supported rendering foundation.
+Fabric API 0.170.0+26.3 provides the supported 26.3 rendering foundation, including chunk-level collection of block-entity render data.
 
-This is an integration step, not a claim of a measured FPS increase. FPS gains will only be reported after repeatable vanilla-versus-mod benchmarks.
+FPS Unlimited now includes an optional client tick profiler. It is disabled by default and does not change gameplay or rendering. Enable it by adding this Java argument:
+
+```text
+-Dfps_unlimited.profiler=true
+```
+
+When enabled, it reports average, 95th-percentile, and maximum client tick time every 200 ticks. These measurements help identify tick-time spikes; they are not GPU frame-time measurements and do not themselves increase FPS.
 
 ## Development principles
 
 - Measure against an unmodified vanilla baseline.
 - Prefer exact-output optimizations.
-- Test on the target Minecraft version before adding more complex renderer changes.
+- Test on the target Minecraft version before adding complex renderer changes.
 - Support additional Minecraft versions and mod loaders only after the first target is stable.
+- Report FPS gains only after repeatable vanilla-versus-mod benchmarks.
