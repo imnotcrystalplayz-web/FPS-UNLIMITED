@@ -1,7 +1,6 @@
 package dev.crystalplayz.packedworldgen.mixin;
 
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -14,8 +13,7 @@ public abstract class BlockExperienceMixin {
 
     @ModifyVariable(method = "popExperience", at = @At("HEAD"), argsOnly = true)
     private int packedworldgen$boostOreExperience(int originalAmount) {
-        ResourceLocation id = BuiltInRegistries.BLOCK.getKey((Block) (Object) this);
-        String path = id.getPath();
+        String path = BuiltInRegistries.BLOCK.getKey((Block) (Object) this).getPath();
 
         boolean isExperienceOre = switch (path) {
             case "coal_ore",
