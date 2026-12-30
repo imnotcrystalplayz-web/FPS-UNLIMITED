@@ -1,4 +1,4 @@
-name: Build
+name: Build Packed Worldgen
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -33,7 +33,18 @@ jobs:
       - name: Upload compiled mod JAR
         uses: actions/upload-artifact@v4
         with:
-          name: fps-unlimited-minecraft-26.3
+          name: packed-worldgen-minecraft-26.3
           path: build/libs/*.jar
           if-no-files-found: error
           retention-days: 14
+
+      - name: Publish direct JAR download
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: packed-worldgen-build-${{ github.run_number }}
+          name: Packed Worldgen Build ${{ github.run_number }}
+          target_commitish: main
+          prerelease: true
+          generate_release_notes: false
+          files: build/libs/*.jar

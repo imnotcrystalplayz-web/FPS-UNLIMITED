@@ -1,28 +1,16 @@
 {
   "schemaVersion": 1,
-  "id": "fps_unlimited",
+  "id": "packedworldgen",
   "version": "${version}",
-  "name": "FPS Unlimited",
-  "description": "Behind-the-scenes performance optimizations while preserving vanilla visuals and gameplay.",
+  "name": "Packed Worldgen",
+  "description": "Extremely dense vanilla ore generation, larger ore veins, frequent villages, and toolsmith-heavy villages with upgraded toolsmith loot.",
   "authors": [
     "CrystalPlayz"
   ],
-  "contact": {
-    "sources": "https://github.com/imnotcrystalplayz-web/FPS-UNLIMITED"
-  },
   "license": "All-Rights-Reserved",
   "environment": "*",
-  "entrypoints": {
-    "main": [
-      "dev.crystalplayz.fpsunlimited.FPSUnlimited"
-    ],
-    "client": [
-      "dev.crystalplayz.fpsunlimited.client.FPSUnlimitedClient"
-    ]
-  },
   "depends": {
     "fabricloader": ">=0.19.5",
-    "fabric-api": ">=0.170.0+26.3",
     "minecraft": "~26.3",
     "java": ">=25"
   }
