@@ -3,7 +3,7 @@
   "id": "packedworldgen",
   "version": "${version}",
   "name": "Packed Worldgen",
-  "description": "Extremely dense vanilla ore generation, larger ore veins, frequent villages, and toolsmith-heavy villages with upgraded toolsmith loot.",
+  "description": "Extremely abundant vanilla ores, frequent villages, upgraded weaponsmith loot, preserved natural stone layers, and massive mining XP.",
   "authors": [
     "CrystalPlayz"
   ],
@@ -13,5 +13,8 @@
     "fabricloader": ">=0.19.5",
     "minecraft": "~26.3",
     "java": ">=25"
-  }
+  },
+  "mixins": [
+    "packedworldgen.mixins.json"
+  ]
 }
