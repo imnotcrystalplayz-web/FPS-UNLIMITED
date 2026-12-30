@@ -135,17 +135,6 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/savanna/houses/savanna_tool_smith_1",
-        "processors": {
-          "processors": []
-        },
-        "projection": "rigid"
-      },
-      "weight": 24
-    },
-    {
-      "element": {
-        "element_type": "minecraft:legacy_single_pool_element",
         "location": "minecraft:village/savanna/houses/savanna_fletcher_house_1",
         "processors": {
           "processors": []
@@ -240,7 +229,7 @@
         },
         "projection": "rigid"
       },
-      "weight": 2
+      "weight": 24
     },
     {
       "element": {
@@ -251,7 +240,7 @@
         },
         "projection": "rigid"
       },
-      "weight": 2
+      "weight": 24
     },
     {
       "element": {
@@ -344,7 +333,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/savanna/houses/savanna_tool_smith_1",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_1",
         "processors": {
           "processors": []
         },
@@ -355,7 +344,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/savanna/houses/savanna_tool_smith_1",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_1",
         "processors": {
           "processors": []
         },
@@ -366,7 +355,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/savanna/houses/savanna_tool_smith_1",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_1",
         "processors": {
           "processors": []
         },
@@ -377,7 +366,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/savanna/houses/savanna_tool_smith_1",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_1",
         "processors": {
           "processors": []
         },
@@ -388,7 +377,62 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/savanna/houses/savanna_tool_smith_1",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_1",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_2",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_2",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_2",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_2",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/savanna/houses/savanna_weaponsmith_2",
         "processors": {
           "processors": []
         },

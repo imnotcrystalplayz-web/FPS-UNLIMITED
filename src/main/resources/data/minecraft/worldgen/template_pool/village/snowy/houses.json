@@ -146,17 +146,6 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/snowy/houses/snowy_tool_smith_1",
-        "processors": {
-          "processors": []
-        },
-        "projection": "rigid"
-      },
-      "weight": 24
-    },
-    {
-      "element": {
-        "element_type": "minecraft:legacy_single_pool_element",
         "location": "minecraft:village/snowy/houses/snowy_fletcher_house_1",
         "processors": {
           "processors": []
@@ -273,7 +262,7 @@
         },
         "projection": "rigid"
       },
-      "weight": 2
+      "weight": 24
     },
     {
       "element": {
@@ -335,7 +324,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/snowy/houses/snowy_tool_smith_1",
+        "location": "minecraft:village/snowy/houses/snowy_weapon_smith_1",
         "processors": {
           "processors": []
         },
@@ -346,7 +335,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/snowy/houses/snowy_tool_smith_1",
+        "location": "minecraft:village/snowy/houses/snowy_weapon_smith_1",
         "processors": {
           "processors": []
         },
@@ -357,7 +346,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/snowy/houses/snowy_tool_smith_1",
+        "location": "minecraft:village/snowy/houses/snowy_weapon_smith_1",
         "processors": {
           "processors": []
         },
@@ -368,7 +357,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/snowy/houses/snowy_tool_smith_1",
+        "location": "minecraft:village/snowy/houses/snowy_weapon_smith_1",
         "processors": {
           "processors": []
         },
@@ -379,7 +368,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/snowy/houses/snowy_tool_smith_1",
+        "location": "minecraft:village/snowy/houses/snowy_weapon_smith_1",
         "processors": {
           "processors": []
         },

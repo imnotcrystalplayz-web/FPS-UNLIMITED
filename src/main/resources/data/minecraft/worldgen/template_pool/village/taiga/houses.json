@@ -93,15 +93,6 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/taiga/houses/taiga_tool_smith_1",
-        "processors": "minecraft:mossify_10_percent",
-        "projection": "rigid"
-      },
-      "weight": 24
-    },
-    {
-      "element": {
-        "element_type": "minecraft:legacy_single_pool_element",
         "location": "minecraft:village/taiga/houses/taiga_fletcher_house_1",
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
@@ -187,7 +178,7 @@
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
-      "weight": 2
+      "weight": 24
     },
     {
       "element": {
@@ -196,7 +187,7 @@
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
-      "weight": 2
+      "weight": 24
     },
     {
       "element": {
@@ -252,7 +243,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/taiga/houses/taiga_tool_smith_1",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_1",
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
@@ -261,7 +252,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/taiga/houses/taiga_tool_smith_1",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_1",
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
@@ -270,7 +261,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/taiga/houses/taiga_tool_smith_1",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_1",
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
@@ -279,7 +270,7 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/taiga/houses/taiga_tool_smith_1",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_1",
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
@@ -288,7 +279,52 @@
     {
       "element": {
         "element_type": "minecraft:legacy_single_pool_element",
-        "location": "minecraft:village/taiga/houses/taiga_tool_smith_1",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_1",
+        "processors": "minecraft:mossify_10_percent",
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_2",
+        "processors": "minecraft:mossify_10_percent",
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_2",
+        "processors": "minecraft:mossify_10_percent",
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_2",
+        "processors": "minecraft:mossify_10_percent",
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_2",
+        "processors": "minecraft:mossify_10_percent",
+        "projection": "rigid"
+      },
+      "weight": 24
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "minecraft:village/taiga/houses/taiga_weaponsmith_2",
         "processors": "minecraft:mossify_10_percent",
         "projection": "rigid"
       },
